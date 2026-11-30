@@ -32,7 +32,7 @@ See below for a quickstart guide:
 
 Run these commands from the repository root with NumPy and Matplotlib installed. The live viewer also needs a graphical display.
 
-**View standard simulation.** To view the standard forest fire simulation, after opening the simulator with `python main.py`, use the menu bar to select File -> Open and select `./ca_descriptions/forest_fire_model.py`. The standard functionality of the simulator can be used with our model and there is a button to view the time when the town is ignited above the grid after you have ran a simulation. If you want to change the wind speed, or wind direction, or starting fire location that will have to be changed in the `./ca_descriptions/forest_fire_model.py` code directly.
+**View CAPyLE simulation.** To view the forest fire simulation, after opening the simulator with `python main.py`, use the menu bar to select File -> Open and select `./ca_descriptions/forest_fire_model.py`. The standard functionality of the simulator can be used with our model and there is a button to view the time when the town is ignited above the grid after you have ran a simulation. If you want to change the wind speed, or wind direction, or starting fire location that will have to be changed in the `./ca_descriptions/forest_fire_model.py` code directly.
 
 **Watch the fire spread.** This replays the settings used in the [example video](experiments/results/fire-spread-0p4h.mp4). Use the playback buttons or frame slider to inspect how many neighbours the fire spread through in one frame.
 
