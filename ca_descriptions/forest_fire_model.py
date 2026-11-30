@@ -101,7 +101,7 @@ class Context:
     # Direction the wind blows from in compass degrees (0 = northerly, 90 = easterly)
     wind_from_deg = 0.0
     # Wind speed in m/s
-    wind_speed = 5.0
+    wind_speed = 0.0
     # The current simulation step
     step = 0
     # The step at which it arrives at the town
